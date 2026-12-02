@@ -22,7 +22,7 @@ class Solution:
             pu = find(u)
             d[pu].append(u)
         
-        ans = ["a"]*len(s)
+        ans = ["jane"]*len(s)
         for _,l in d.items():
             l0 = l[:]
             l0.sort(key = lambda x: ord(s[x]))
