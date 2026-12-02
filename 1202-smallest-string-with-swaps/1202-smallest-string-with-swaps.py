@@ -1,8 +1,6 @@
 class Solution:
     def smallestStringWithSwaps(self, s: str, pairs: list[list[int]]) -> str:
         parent = [i for i in range(len(s))]
-        size = [1 for _ in range(len(s))]
-
         def find(u):
             if parent[u] == u:
                 return u
@@ -13,10 +11,7 @@ class Solution:
             pu,pv = find(u),find(v)
             if pu == pv:
                 return
-            elif size[pu]>size[pv]:
-                parent[pu] = parent[pv]
-            else:
-                parent[pv] = parent[pu]
+            parent[pv] = parent[pu]
         
         for u,v in pairs:
             union(u,v)
