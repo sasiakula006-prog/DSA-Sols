@@ -220,6 +220,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1903-largest-odd-number-in-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3884-first-matching-character-from-both-ends) |
@@ -568,6 +569,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1106-parsing-a-boolean-expression](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1106-parsing-a-boolean-expression) |
 | [2104-sum-of-subarray-ranges](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2104-sum-of-subarray-ranges) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -856,6 +858,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1260-shift-2d-grid) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Knapsack Problem
 |  |
