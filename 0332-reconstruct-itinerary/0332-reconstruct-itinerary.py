@@ -1,6 +1,7 @@
 class Solution:
     def findItinerary(self, tickets: list[list[str]]) -> list[str]:
         ans = []
+        tickets.sort(reverse = True)
 
         def dfs(u):
             while adj[u]:
@@ -12,8 +13,6 @@ class Solution:
         for u,v in tickets:
             adj[u].append(v)
 
-        for u in adj.keys():
-            adj[u].sort(reverse = True)
         
         dfs("JFK")
 
