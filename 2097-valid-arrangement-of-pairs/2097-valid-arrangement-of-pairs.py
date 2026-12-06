@@ -8,8 +8,6 @@ class Solution:
                 return
             ans.append((p,u))
 
-        n = len(pairs)
-
         adj = defaultdict(list)
         indg = defaultdict(int)
         outdg = defaultdict(int)
