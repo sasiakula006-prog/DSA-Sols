@@ -25,5 +25,5 @@ class Solution:
         if st==-1:
             dfs(-1,pairs[0][0])
         else:
-            dfs(-1,u)
+            dfs(-1,st)
         return ans[::-1]
