@@ -7,14 +7,10 @@ class Solution:
                 dfs(adj[u].pop())
             ans.append(u)
 
-        indg = defaultdict(int)
-        outdg = defaultdict(int)
         adj = defaultdict(list)
 
         for u,v in tickets:
             adj[u].append(v)
-            indg[v] +=1
-            outdg[u] +=1
 
         for u in adj.keys():
             adj[u].sort(reverse = True)
