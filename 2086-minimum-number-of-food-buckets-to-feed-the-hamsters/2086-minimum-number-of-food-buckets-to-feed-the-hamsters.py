@@ -6,17 +6,15 @@ class Solution:
         for (i,char) in enumerate(hamsters):
             if char == '.':
                 cns=0
-                continue
-            cns +=1
-            if i-prev==2:
-                continue
-            elif cns>2:
-                return -1
             else:
+                cns +=1
+                if i-prev==2:
+                    continue
+                elif cns>2:
+                    return -1
                 prev = i
                 ans+=1
 
-                
         if cns==2 :
             return -1
         return ans
