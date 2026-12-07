@@ -4,17 +4,19 @@ class Solution:
         ans = 0
         cns = 1
         for (i,char) in enumerate(hamsters):
-            if char == 'H':
-                cns +=1
-                if i-prev==2:
-                    continue
-                elif cns>2:
-                    return -1
-                else:
-                    prev = i
-                    ans+=1
+            if char == '.':
+                cns=0
+                continue
+            cns +=1
+            if i-prev==2:
+                continue
+            elif cns>2:
+                return -1
             else:
-                cns = 0
-        if cns==2:
+                prev = i
+                ans+=1
+
+                
+        if cns==2 :
             return -1
         return ans
