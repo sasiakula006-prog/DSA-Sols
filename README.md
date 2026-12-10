@@ -119,6 +119,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2301-match-substring-after-replacement) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -483,6 +484,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2295-replace-elements-in-an-array](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2301-match-substring-after-replacement) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3312-sorted-gcd-pair-queries) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -875,6 +877,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1260-shift-2d-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Knapsack Problem
