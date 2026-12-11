@@ -1,7 +1,7 @@
 class Solution:
     def canMakeSubsequence(self, s: str, t: str) -> bool:
         m,n = len(s),len(t)
-        inf = float('inf')
+        '''inf = float('inf')
         pre = [0]*(m+1)
         j = 0
         for i in range(m):
@@ -35,5 +35,17 @@ class Solution:
                 return True
             if i == m-1 and pre[i]<n:
                 return True
-        return False
-        
+        return False'''
+        i,j = 0,0
+        for char in t:
+            if char == s[j]:
+                j+=1
+            if char == s[i]:
+                i+=1
+                if i>j:
+                    j=i
+            elif i==j:
+                j+=1
+            if j==m:
+                return True
+        return False     
