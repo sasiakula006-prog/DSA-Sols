@@ -160,6 +160,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3884-first-matching-character-from-both-ends) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3940-limit-occurrences-in-sorted-array) |
+| [3983-subsequence-after-one-replacement](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -234,6 +235,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3941-password-strength) |
+| [3983-subsequence-after-one-replacement](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
