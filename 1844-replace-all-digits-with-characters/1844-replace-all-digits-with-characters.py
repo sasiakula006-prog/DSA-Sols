@@ -1,7 +1,6 @@
 class Solution:
     def replaceDigits(self, s: str) -> str:
-        alph = 'abcdefghijklmnopqrstuvwxyz'
-        d = {ord(char):char for char in alph}
+        d = {ord(char):char for char in 'abcdefghijklmnopqrstuvwxyz'}
         ans = []
 
         for i in range(len(s)):
