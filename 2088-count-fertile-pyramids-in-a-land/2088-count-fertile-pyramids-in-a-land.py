@@ -26,8 +26,7 @@ class Solution:
         ans = 0
         for i in range(m):
             for j in range(n):
-                if grid[i][j]:
-                    ans += (fp(i,j)+fh(i,j))
+                ans += max(0,(fp(i,j)+fh(i,j)))
 
         return ans
         
