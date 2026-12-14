@@ -1,32 +1,27 @@
 class Solution:
     def countPyramids(self, grid: list[list[int]]) -> int:
-        m,n = len(grid),len(grid[0])
 
-        dp_p = [[-1 for _ in range(n)] for _ in range(m)]
-        dp_h = [[-1 for _ in range(n)] for _ in range(m)]
-
-        def fp(i,j):
-            if not(0<=i<m and 0<=j<n) or grid[i][j] !=1:
-                return -1
-            if dp_p[i][j] != -1:
-                return dp_p[i][j]
-            
-            dp_p[i][j] = min(fp(i+1,j),fp(i+1,j+1),fp(i+1,j-1))+1
-            return dp_p[i][j]
-
-        def fh(i,j):
-            if not(0<=i<m and 0<=j<n) or grid[i][j] !=1:
-                return -1
-            if dp_h[i][j] != -1:
-                return dp_h[i][j]
-            
-            dp_h[i][j] = min(fh(i-1,j),fh(i-1,j+1),fh(i-1,j-1))+1
-            return dp_h[i][j]
-        
-        ans = 0
-        for i in range(m):
+        def f(g):
+            m,n = len(grid),len(grid[0])
+            dp = [[-1 for _ in range(n)] for _ in range(m)]
+            ans = 0
             for j in range(n):
-                ans += max(0,(fp(i,j)+fh(i,j)))
+                if g[-1][j]:
+                    dp[-1][j] = 0
+                
+            for i in range(m):
+                if g[i][0]:
+                    dp[i][0] = 0
+                if g[i][-1]:
+                    dp[i][-1] = 0
+            
+            for i in range(m-2,-1,-1):
+                for j in range(1,n-1):
+                    if g[i][j]:
+                        dp[i][j] = min(dp[i+1][j-1],dp[i+1][j],dp[i+1][j+1])+1
+                        ans += dp[i][j]
+            return ans
 
-        return ans
+
+        return f(grid)+f(grid[::-1])
         
