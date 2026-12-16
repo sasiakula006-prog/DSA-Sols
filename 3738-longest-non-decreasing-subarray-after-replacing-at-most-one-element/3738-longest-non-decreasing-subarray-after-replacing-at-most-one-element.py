@@ -25,12 +25,6 @@ class Solution:
                 if nums[i-1]<=nums[i+1]:
                     ans = max(ans,left[i-1]+3+right[i+1])
         
-        if nums[0]<=nums[1]:
-            ans = max(ans,right[0]+1)
-        else:
-            ans = max(ans,right[1]+2)
-        if nums[-1]>=nums[-2]:
-            ans = max(ans,left[-1]+1)
-        else:
-            ans = max(ans,left[-2]+2)
+        ans = max(ans,right[1]+2,left[-2]+2)
+
         return ans
