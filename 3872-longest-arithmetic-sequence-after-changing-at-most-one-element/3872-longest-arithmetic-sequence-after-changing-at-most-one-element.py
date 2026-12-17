@@ -15,7 +15,7 @@ class Solution:
             if rd[i]==rd[i+1]:
                 right[i] += max(right[i+1],2)
         
-        ans = 0
+        ans = 3
         for i in range(1,n-1):
             if ld[i]==rd[i]:
                 ans = max(ans,max(left[i],2)+max(right[i],2)-1)
@@ -30,6 +30,6 @@ class Solution:
                     if a == rd[i+1]:
                         ans = max(ans,max(right[i+1],2)+2)
 
-        ans = max(ans,right[1]+1,left[-2]+1,3)
+        ans = max(ans,right[1]+1,left[-2]+1)
         
         return ans
