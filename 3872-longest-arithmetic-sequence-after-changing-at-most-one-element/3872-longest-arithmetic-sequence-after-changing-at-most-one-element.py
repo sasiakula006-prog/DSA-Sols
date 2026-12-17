@@ -2,8 +2,7 @@ class Solution:
     def longestArithmetic(self, nums: List[int]) -> int:
         n = len(nums)
 
-        left,right = [1]*n,[1]*n  
-        ld,rd = [float('inf')]*n,[float('inf')]*n
+        left,right,ld,rd = [1]*n,[1]*n,[float('inf')]*n,[float('inf')]*n
         
         for i in range(1,n):
             ld[i] = nums[i]-nums[i-1]
