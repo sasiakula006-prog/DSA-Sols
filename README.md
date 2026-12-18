@@ -931,6 +931,7 @@
 | [0595-big-countries](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1068-product-sales-analysis-i) |
+| [1075-project-employees-i](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1075-project-employees-i) |
 | [1251-average-selling-price](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
