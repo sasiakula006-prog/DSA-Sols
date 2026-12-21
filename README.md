@@ -238,6 +238,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2301-match-substring-after-replacement) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -304,6 +305,7 @@
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2050-parallel-courses-iii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
