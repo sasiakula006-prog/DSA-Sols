@@ -10,6 +10,7 @@ class Solution:
                 return False 
             if j==n and (w==0 or r==0):
                 return False
+                
             st = (i,j,w,r)
             if st in dp: 
                 return dp[st]
