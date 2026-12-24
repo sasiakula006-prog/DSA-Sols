@@ -637,6 +637,7 @@
 | [0050-powx-n](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0368-largest-divisible-subset) |
 | [0556-next-greater-element-iii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0556-next-greater-element-iii) |
 | [1201-ugly-number-iii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1201-ugly-number-iii) |
@@ -1031,4 +1032,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
