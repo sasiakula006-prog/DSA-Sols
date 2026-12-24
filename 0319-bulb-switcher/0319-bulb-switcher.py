@@ -1,3 +1,3 @@
 class Solution:
     def bulbSwitch(self, n: int) -> int:
-        return int((math.sqrt(n+0.5))//1)
+        return math.isqrt(n)
