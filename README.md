@@ -349,6 +349,7 @@
 | [0547-number-of-provinces](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0743-network-delay-time) |
@@ -389,6 +390,7 @@
 | [0547-number-of-provinces](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0743-network-delay-time) |
@@ -640,6 +642,7 @@
 | [0319-bulb-switcher](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0368-largest-divisible-subset) |
 | [0556-next-greater-element-iii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0556-next-greater-element-iii) |
+| [0672-bulb-switcher-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1248-count-number-of-nice-subarrays) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -737,6 +740,7 @@
 | ------- |
 | [0090-subsets-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0222-count-complete-tree-nodes) |
+| [0672-bulb-switcher-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0672-bulb-switcher-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3882-minimum-xor-path-in-a-grid) |
