@@ -14,13 +14,13 @@ class Solution:
                 visible[i] =1
                 cnt = max(cnt-1,lights[i])
             
-        cnt,ans = 0,0
+        l,ans = 0,0
         for i in range(n):
             if not visible[i]:
-                cnt +=1
+                l +=1
                 if (i<n-1 and visible[i+1]) or i==n-1:
-                    ans += (cnt+2)//3
-                    cnt = 0
+                    ans += (l+2)//3
+                    l = 0
         
         return ans
         
