@@ -18,7 +18,7 @@ class Solution:
         for i in range(n):
             if not visible[i]:
                 l +=1
-                if (i<n-1 and visible[i+1]) or i==n-1:
+                if i==n-1 or visible[i+1] :
                     ans += (l+2)//3
                     l = 0
         
