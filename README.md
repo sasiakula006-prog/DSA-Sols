@@ -130,6 +130,7 @@
 | [3312-sorted-gcd-pair-queries](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3620-network-recovery-pathways) |
@@ -317,6 +318,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2262-total-appeal-of-a-string) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3620-network-recovery-pathways) |
 | [3665-twisted-mirror-path-count](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3665-twisted-mirror-path-count) |
@@ -460,6 +462,7 @@
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3620-network-recovery-pathways) |
@@ -748,6 +751,7 @@
 | [0090-subsets-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0222-count-complete-tree-nodes) |
 | [0672-bulb-switcher-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -790,6 +794,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2050-parallel-courses-iii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/2050-parallel-courses-iii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3620-network-recovery-pathways) |
 ## Shortest Path
 |  |
@@ -1049,4 +1054,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
