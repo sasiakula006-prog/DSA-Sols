@@ -720,6 +720,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0540-single-element-in-a-sorted-array) |
@@ -1063,4 +1064,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sasiakula006-prog/DSA-Sols/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
